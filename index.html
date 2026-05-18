@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kairos — The Operating System for Human Performance</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">◈</span> Kairos
+    </a>
+    <div class="nav-links">
+      <a href="features.html">Features</a>
+      <a href="comparison.html">Compare</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#" class="nav-cta">Get Early Access</a>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="mesh-gradient"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span> Now in Early Access — Join 4,200+ founders
+    </div>
+    <h1 class="hero-title">
+      Your calendar<br/>
+      <span class="gradient-text">finally understands</span><br/>
+      how humans work
+    </h1>
+    <p class="hero-sub">
+      Kairos is the first AI-native performance OS that learns your cognitive rhythm, predicts burnout before it hits, and turns your calendar into a weapon for deep work — not just a container for meetings.
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">Start Free — No Credit Card</a>
+      <a href="features.html" class="btn-ghost">See All 15 Features →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">3.2×</span><span class="stat-label">more deep work hours</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-num">61%</span><span class="stat-label">fewer unnecessary meetings</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-num">89%</span><span class="stat-label">reduction in burnout risk</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="dashboard-mockup">
+      <div class="dash-header">
+        <div class="dash-dots"><span></span><span></span><span></span></div>
+        <span class="dash-title">Kairos · Today's Performance View</span>
+      </div>
+      <div class="dash-body">
+        <div class="energy-bar-section">
+          <div class="section-label">Energy DNA Today</div>
+          <div class="energy-bars">
+            <div class="e-slot peak" style="height:40px">
+              <span class="e-tag">Peak</span>
+              <span class="e-time">9–11 AM</span>
+            </div>
+            <div class="e-slot medium" style="height:28px">
+              <span class="e-time">11–1</span>
+            </div>
+            <div class="e-slot low" style="height:18px">
+              <span class="e-time">1–3</span>
+            </div>
+            <div class="e-slot medium" style="height:28px">
+              <span class="e-time">3–5</span>
+            </div>
+            <div class="e-slot peak" style="height:38px">
+              <span class="e-tag">2nd Peak</span>
+              <span class="e-time">5–7 PM</span>
+            </div>
+          </div>
+        </div>
+        <div class="dash-row">
+          <div class="dash-card burnout">
+            <div class="card-icon">⚡</div>
+            <div class="card-info">
+              <div class="card-label">Burnout Forecast</div>
+              <div class="card-val green">Low Risk</div>
+              <div class="card-sub">Score: 12 / 100</div>
+            </div>
+          </div>
+          <div class="dash-card meetings">
+            <div class="card-icon">🎯</div>
+            <div class="card-info">
+              <div class="card-label">Meeting Necessity</div>
+              <div class="card-val yellow">2 Removable</div>
+              <div class="card-sub">Est. save: 90 min</div>
+            </div>
+          </div>
+        </div>
+        <div class="deep-work-block">
+          <div class="dw-label">◈ Deep Work Fortress — Active</div>
+          <div class="dw-time">9:00 AM → 11:00 AM</div>
+          <div class="dw-shield">Auto-declining 3 pending invites</div>
+        </div>
+        <div class="goal-progress">
+          <div class="section-label">Goal-to-Calendar Progress</div>
+          <div class="goal-item">
+            <span>Launch MVP</span>
+            <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+            <span class="prog-pct">68%</span>
+          </div>
+          <div class="goal-item">
+            <span>Q2 Revenue</span>
+            <div class="progress-bar"><div class="progress-fill amber" style="width:41%"></div></div>
+            <span class="prog-pct">41%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM SECTION -->
+<section class="problem-section">
+  <div class="container">
+    <div class="problem-label">The Problem with Every Other Tool</div>
+    <h2 class="section-title">Calendars were built for <span class="strike">meetings</span>.<br/>We built Kairos for <em>humans</em>.</h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="prob-icon">😤</div>
+        <h3>Clockwise & Reclaim move blocks around</h3>
+        <p>They optimize for meeting gaps. They don't know if you're mentally exhausted or running on fumes.</p>
+      </div>
+      <div class="problem-card">
+        <div class="prob-icon">📅</div>
+        <h3>Every tool is calendar-first</h3>
+        <p>None connect your goals to your days. None predict burnout. None know when <em>you</em> do your best thinking.</p>
+      </div>
+      <div class="problem-card">
+        <div class="prob-icon">🔥</div>
+        <h3>Burnout is invisible until it's too late</h3>
+        <p>By the time you feel it, you've lost weeks. No tool gives you a leading indicator. Until now.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES GRID -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="section-eyebrow">What Makes Kairos Different</div>
+    <h2 class="section-title">15 capabilities that <span class="gradient-text">don't exist anywhere else</span></h2>
+    <div class="features-grid">
+
+      <div class="feature-card featured">
+        <div class="feat-num">01</div>
+        <div class="feat-icon">🧠</div>
+        <h3>Energy DNA Profiling</h3>
+        <p>AI builds a neurological performance model unique to you — not based on averages, but on your actual cognitive peaks, troughs, and recovery windows across weeks of observation.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">02</div>
+        <div class="feat-icon">🔥</div>
+        <h3>Burnout Forecast Index</h3>
+        <p>A real-time score (0–100) showing your burnout trajectory 2–3 weeks before it hits, with specific calendar changes that will bring you back to sustainable.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">03</div>
+        <div class="feat-icon">🎯</div>
+        <h3>Meeting Necessity Score</h3>
+        <p>Every meeting request gets an AI score. Kairos identifies meetings that could be an email, async Loom, or a Notion doc — and drafts the alternative for you.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">04</div>
+        <div class="feat-icon">🏰</div>
+        <h3>Deep Work Fortress</h3>
+        <p>Inviolable focus blocks that auto-decline invites, send context-aware hold messages, silence all notifications, and resume your last task automatically when the block ends.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">05</div>
+        <div class="feat-icon">🎯</div>
+        <h3>Goal-to-Calendar Bridge</h3>
+        <p>Set a quarterly goal. Kairos reverse-engineers the tasks required and backfills your calendar automatically — linking every calendar event to a goal milestone.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">06</div>
+        <div class="feat-icon">💡</div>
+        <h3>Cognitive Load Balancer</h3>
+        <p>Measures mental weight of every task (not just time) and distributes your week to prevent the 3 PM cognitive crash. Thinks in cognitive cost, not clock hours.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">07</div>
+        <div class="feat-icon">⚡</div>
+        <h3>Cascade Intelligence</h3>
+        <p>When one thing shifts, Kairos re-optimizes your entire week in under 2 seconds — respecting your energy peaks, meeting minimums, and recovery needs simultaneously.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">08</div>
+        <div class="feat-icon">💰</div>
+        <h3>Time ROI Dashboard</h3>
+        <p>See exactly which meetings, people, and projects generate vs. drain your productive output. Kairos tags every recurring meeting with a value score after 4 weeks.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">09</div>
+        <div class="feat-icon">🤝</div>
+        <h3>Team Synchrony Engine</h3>
+        <p>For teams: overlays everyone's Energy DNA to find the moments when the whole team is in peak state simultaneously — so your best meetings happen at the best time.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">10</div>
+        <div class="feat-icon">🌱</div>
+        <h3>Life Harmony Layer</h3>
+        <p>Kairos integrates your personal life (gym, family, hobbies, health) with work — and treats them as equally important. It will never let work eat your recovery time without asking.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">11</div>
+        <div class="feat-icon">📡</div>
+        <h3>Async Conversion Engine</h3>
+        <p>AI rewrites meeting requests into async briefs — pre-written Loom scripts, structured Notion templates, or Linear tickets — and sends them on your behalf.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">12</div>
+        <div class="feat-icon">🔮</div>
+        <h3>Predictive Presence</h3>
+        <p>Kairos predicts your availability 6 weeks in advance with 87% accuracy — so your team and clients can self-schedule without the back-and-forth.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">13</div>
+        <div class="feat-icon">😮‍💨</div>
+        <h3>Smart Recovery Blocks</h3>
+        <p>After every high-stakes meeting, presentation, or decision sprint, Kairos automatically inserts recovery time calibrated to the intensity — not just a flat 15-minute buffer.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">14</div>
+        <div class="feat-icon">👥</div>
+        <h3>Relationship ROI Map</h3>
+        <p>A visual heat map of who you spend time with vs. what outcomes they drive. Surfaces neglected high-value relationships and over-indexed low-value ones.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feat-num">15</div>
+        <div class="feat-icon">🚀</div>
+        <h3>Founder Mode Autopilot</h3>
+        <p>A special mode for startup founders: Kairos optimizes for revenue-generating activities, auto-declines anything not tied to growth metrics, and runs a weekly ROI audit of your calendar.</p>
+        <div class="feat-tag">Exclusive</div>
+      </div>
+
+    </div>
+    <div class="features-cta">
+      <a href="features.html" class="btn-primary">Explore All Features in Detail</a>
+      <a href="comparison.html" class="btn-ghost">See Full Competitor Comparison →</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section">
+  <div class="container">
+    <div class="section-eyebrow">How Kairos Works</div>
+    <h2 class="section-title">From chaotic calendar<br/>to <span class="gradient-text">performance machine</span></h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>Connect & Learn</h3>
+          <p>Kairos connects to Google or Outlook Calendar. Over 7 days it silently observes your patterns — when you actually get work done, when you're dead, and what types of work you do when.</p>
+        </div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Build Your Energy DNA</h3>
+          <p>Your personal cognitive rhythm model is built. Kairos knows your peak windows, your low-energy troughs, your meeting tolerance, and your optimal deep work session length.</p>
+        </div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>Goals Set the Strategy</h3>
+          <p>You input your top 3 goals for the quarter. Kairos decomposes them into weekly tasks and starts reserving calendar space — automatically.</p>
+        </div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <h3>Kairos Runs Your Week</h3>
+          <p>Every morning you get a performance brief. Kairos handles invite management, focus protection, cascade rescheduling, and burnout monitoring — continuously and automatically.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-eyebrow">Early Access Users</div>
+    <h2 class="section-title">What builders are saying</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I switched from Clockwise 3 months ago. Kairos found that my 'productive' 2–4 PM slot was actually my worst cognitive window. Moving deep work to mornings changed everything."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#6366f1">SR</div>
+          <div>
+            <div class="testi-name">Sarah Reyes</div>
+            <div class="testi-role">Founder, Pando AI</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The Burnout Forecast called it 3 weeks before I felt it. I was skeptical — then I looked at my calendar and it was exactly right. This is genuinely category-defining."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#10b981">MK</div>
+          <div>
+            <div class="testi-name">Marcus Kim</div>
+            <div class="testi-role">CTO, Loopline Systems</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Goal-to-Calendar Bridge is insane. I set 'Close Series A' as a goal and Kairos built a 90-day calendar plan from it. We closed 6 weeks early."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#f59e0b">JP</div>
+          <div>
+            <div class="testi-name">Jamie Park</div>
+            <div class="testi-role">CEO, Vanta Clone (stealth)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-eyebrow">Pricing</div>
+    <h2 class="section-title">Simple, transparent,<br/><span class="gradient-text">worth every penny</span></h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Solo</div>
+        <div class="plan-price">$19<span>/mo</span></div>
+        <div class="plan-desc">For individual founders and operators</div>
+        <ul class="plan-features">
+          <li>✓ Energy DNA Profiling</li>
+          <li>✓ Burnout Forecast Index</li>
+          <li>✓ Deep Work Fortress</li>
+          <li>✓ Goal-to-Calendar Bridge</li>
+          <li>✓ Cascade Intelligence</li>
+          <li>✓ Meeting Necessity Score</li>
+          <li>✓ Async Conversion Engine</li>
+          <li class="dim">✗ Team Synchrony Engine</li>
+          <li class="dim">✗ Relationship ROI Map</li>
+        </ul>
+        <a href="#" class="btn-outline">Start Free Trial</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name">Team</div>
+        <div class="plan-price">$49<span>/mo per seat</span></div>
+        <div class="plan-desc">For high-performing teams of 2–25</div>
+        <ul class="plan-features">
+          <li>✓ Everything in Solo</li>
+          <li>✓ Team Synchrony Engine</li>
+          <li>✓ Relationship ROI Map</li>
+          <li>✓ Time ROI Dashboard</li>
+          <li>✓ Life Harmony Layer</li>
+          <li>✓ Predictive Presence</li>
+          <li>✓ Smart Recovery Blocks</li>
+          <li>✓ Team Burnout Alerts</li>
+          <li>✓ Admin analytics & controls</li>
+        </ul>
+        <a href="#" class="btn-primary">Start Free Trial</a>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">Custom</div>
+        <div class="plan-desc">For organizations of 25+ people</div>
+        <ul class="plan-features">
+          <li>✓ Everything in Team</li>
+          <li>✓ SCIM + SSO</li>
+          <li>✓ Custom Energy DNA models</li>
+          <li>✓ Executive performance reports</li>
+          <li>✓ Dedicated success manager</li>
+          <li>✓ SLA + 99.9% uptime</li>
+          <li>✓ On-prem option</li>
+          <li>✓ API access</li>
+          <li>✓ White-label option</li>
+        </ul>
+        <a href="#" class="btn-outline">Talk to Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-mesh"></div>
+      <h2>Your competitors are already<br/>optimizing their calendars.</h2>
+      <p>Join 4,200+ founders and operators who use Kairos to protect deep work, prevent burnout, and turn their goals into calendar reality.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn-primary large">Get Early Access Free</a>
+        <span class="cta-note">No credit card. Cancel anytime. Free for 30 days.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">◈</span> Kairos
+        </a>
+        <p>The Operating System for Human Performance.<br/>Built for founders, operators, and teams who refuse to burn out.</p>
+        <div class="footer-social">
+          <a href="#">𝕏</a>
+          <a href="#">in</a>
+          <a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Product</div>
+          <a href="features.html">All Features</a>
+          <a href="comparison.html">Compare</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#">Changelog</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Legal</div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">GDPR</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kairos Inc. All rights reserved.</span>
+      <span>Made with ◈ for deep workers everywhere</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
